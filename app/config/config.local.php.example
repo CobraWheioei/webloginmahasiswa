@@ -1,0 +1,19 @@
+<?php
+declare(strict_types=1);
+
+/**
+ * Contoh konfigurasi lokal (salin ke `config.local.php` dan sesuaikan).
+ * File `config.local.php` diabaikan oleh Git (.gitignore).
+ */
+return [
+    'app' => [
+        'env' => 'production',
+    ],
+    'db' => [
+        'host'     => '127.0.0.1',
+        'port'     => 3306,
+        'dbname'   => 'portal_k6',
+        'username' => 'root',
+        'password' => '',
+    ],
+];

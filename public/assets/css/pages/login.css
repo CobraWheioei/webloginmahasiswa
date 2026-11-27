@@ -1,0 +1,313 @@
+/* ==========================================================================
+   Login Page Styles (`docs/design/login.jpg`)
+   ========================================================================== */
+
+.login-page {
+    min-height: 100vh;
+    max-width: 1432px;
+    margin: 0 auto;
+    padding: 36px 44px 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.46fr) minmax(390px, 1fr);
+    gap: 64px;
+    align-items: center;
+}
+
+/* --- Left Hero Panel --- */
+.login-hero {
+    position: relative;
+    min-height: 742px;
+    border-radius: var(--radius-xl);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    overflow: hidden;
+    padding: 36px 40px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #08121B;
+}
+
+.login-hero__bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    z-index: 0;
+}
+
+.login-hero__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(8, 18, 27, 0.0) 0%,
+        rgba(8, 18, 27, 0.06) 54%,
+        rgba(8, 18, 27, 0.92) 72%,
+        #08121B 100%
+    );
+    z-index: 1;
+}
+
+.login-hero__top,
+.login-hero__bottom {
+    position: relative;
+    z-index: 2;
+}
+
+.login-hero__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: var(--radius-pill);
+    background-color: rgba(10, 22, 34, 0.78);
+    border: 1px solid rgba(124, 233, 237, 0.14);
+    font-size: 0.71875rem;
+    color: var(--text-body-strong);
+}
+
+.hero-scan-icon {
+    color: rgba(245, 248, 250, 0.55);
+}
+
+.login-hero__title {
+    margin-top: 14px;
+    font-family: var(--font-serif);
+    font-size: clamp(2rem, 3.1vw, 2.85rem);
+    font-weight: 400;
+    line-height: 1.16;
+    letter-spacing: -0.01em;
+    color: var(--text-primary);
+}
+
+.login-hero__subtitle {
+    margin-top: 16px;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+.login-hero__divider {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.09);
+    margin: 24px 0 18px;
+}
+
+.login-hero__security {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 0.78125rem;
+    color: var(--text-muted);
+}
+
+/* --- Right Login Form Card --- */
+.login-card {
+    position: relative;
+    background-color: var(--surface-card);
+    border: 1px solid var(--border-card);
+    border-radius: var(--radius-2xl);
+    padding: 38px 36px 30px;
+    overflow: hidden;
+}
+
+.login-card__watermark {
+    position: absolute;
+    top: 4px;
+    right: 42px;
+    width: 242px;
+    opacity: 0.23;
+    pointer-events: none;
+    user-select: none;
+    z-index: 0;
+}
+
+.login-card__inner {
+    position: relative;
+    z-index: 1;
+}
+
+.login-card__title {
+    margin-top: 12px;
+    font-family: var(--font-serif);
+    font-size: clamp(1.65rem, 2.2vw, 2.05rem);
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--text-primary);
+}
+
+.login-card__subtitle {
+    margin-top: 8px;
+    font-size: 0.84375rem;
+    color: var(--text-muted);
+}
+
+.login-form {
+    margin-top: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.login-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 2px;
+}
+
+.text-link-btn {
+    font-size: 0.78125rem;
+    font-weight: 500;
+    color: var(--accent-soft-text);
+    cursor: not-allowed;
+}
+
+.text-link-btn--strong {
+    color: var(--accent);
+    font-weight: 600;
+    margin-left: 4px;
+}
+
+.text-link-btn:hover {
+    text-decoration: underline;
+}
+
+.login-submit-btn {
+    position: relative;
+    height: 50px;
+    margin-top: 2px;
+}
+
+.login-submit-btn .btn__trailing-icon {
+    position: absolute;
+    right: 18px;
+    display: inline-flex;
+    align-items: center;
+}
+
+.login-register-prompt {
+    text-align: center;
+    font-size: 0.78125rem;
+    color: var(--text-muted);
+    margin-top: 2px;
+}
+
+.login-card__divider {
+    height: 1px;
+    background-color: var(--border-subtle);
+    margin-top: 4px;
+}
+
+.login-security-footnote {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    font-size: 0.71875rem;
+    color: var(--text-faint);
+}
+
+/* --- Bottom System Status Bar --- */
+.login-statusbar {
+    margin-top: 34px;
+    padding: 8px 2px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.login-statusbar__left {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.65625rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: var(--text-muted);
+}
+
+.login-statusbar__right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.statusbar-link {
+    font-size: 0.71875rem;
+    color: var(--text-muted);
+    cursor: not-allowed;
+}
+
+.statusbar-link:hover {
+    color: var(--text-secondary);
+}
+
+/* --- Responsive Login --- */
+@media (max-width: 1080px) {
+    .login-page {
+        padding: 28px 28px 24px;
+    }
+
+    .login-grid {
+        gap: 32px;
+        grid-template-columns: 1.1fr 1fr;
+    }
+}
+
+@media (max-width: 900px) {
+    .login-grid {
+        grid-template-columns: 1fr;
+        max-width: 540px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .login-hero {
+        min-height: 320px;
+        padding: 26px 26px 28px;
+    }
+
+    .login-statusbar {
+        max-width: 540px;
+        width: 100%;
+        margin: 24px auto 0;
+    }
+}
+
+@media (max-width: 520px) {
+    .login-page {
+        padding: 16px 14px 20px;
+    }
+
+    .login-card {
+        padding: 28px 20px 24px;
+        border-radius: var(--radius-xl);
+    }
+
+    .login-hero {
+        min-height: 270px;
+        padding: 20px;
+    }
+
+    .login-statusbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
